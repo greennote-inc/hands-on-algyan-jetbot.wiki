@@ -1,6 +1,6 @@
-# ALGYAN Jetbot AI学習キット ハンズオン金沢
+# ALGYAN Jetbot AI学習キット ハンズオン
 
-ALGYAN Jetbot AI学習キット（通称 ALGYAN Jetbot）ハンズオン金沢用テキスです。
+ALGYAN Jetbot AI学習キット（通称 ALGYAN Jetbot）ハンズオン用テキストです。
 何か問題がありましたらお知らせください。 [（Issueに移動）](../issues)!
 
 ## 留意事項
